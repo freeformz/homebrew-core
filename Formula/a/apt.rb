@@ -80,6 +80,8 @@ class Apt < Formula
     system "cmake", "--install", "build"
 
     (pkgetc/"apt.conf.d").mkpath
+    (pkgetc/"sources.list.d").mkpath
+    (pkgetc/"preferences.d").mkpath
   end
 
   test do
